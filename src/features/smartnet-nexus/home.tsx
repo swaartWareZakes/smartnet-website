@@ -398,6 +398,9 @@ export function NexusHome() {
       <footer className="snx-footer">
         <span>SMARTNET TECHNOLOGIES</span>
         <span>ENGINEERING WHAT COMES NEXT</span>
+        <a href="/paia-manual.pdf" target="_blank" rel="noopener noreferrer">
+          PAIA Manual (PDF)
+        </a>
       </footer>
     </div>
   );

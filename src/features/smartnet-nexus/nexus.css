@@ -5890,3 +5890,20 @@ html[data-theme="light"] .snx-entry-kairo-cta {
   object-fit: contain;
   filter: drop-shadow(0 0 16px rgba(56, 189, 248, 0.45));
 }
+
+.snx-footer {
+  height: auto;
+  min-height: 70px;
+  flex-wrap: wrap;
+  padding-block: 14px;
+}
+
+.snx-footer a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+.snx-footer a:hover,
+.snx-footer a:focus-visible {
+  color: var(--sn-accent);
+}
