@@ -71,6 +71,11 @@ export function SmartnetContentPage({
           <Link href="/contact" className="sn-content-cta">
             Start a conversation <span aria-hidden="true">↗</span>
           </Link>
+          {kind === 'about' && (
+            <a href="#company-records" className="sn-btn-secondary">
+              Company records <span aria-hidden="true">↓</span>
+            </a>
+          )}
           {kind === 'portfolio' && (
             <ProjectCallTrigger
               projectName="SmartNet Solutions"
@@ -346,6 +351,56 @@ export function SmartnetContentPage({
               </p>
             </article>
           </div>
+
+          <div className="sn-content-section-head sn-about-method" id="company-records">
+            <span>COMPANY RECORDS</span>
+            <span>PUBLIC DETAILS &amp; DOCUMENTS</span>
+          </div>
+
+          <div className="sn-about-grid">
+            <article className="sn-about-feature">
+              <span>LEGAL ENTITY</span>
+              <h2>Registered in South Africa.</h2>
+              <p>
+                SMART NET TECHNOLOGIES (PTY) LTD<br />
+                Company registration 2021/570418/07
+              </p>
+            </article>
+
+            <article className="sn-about-feature">
+              <span>INFORMATION OFFICER</span>
+              <h2>A direct contact for requests.</h2>
+              <p>
+                Jabulani Aubrey Setaka, Director and Information Officer.
+                Registration reference 2026-073941.
+              </p>
+              <a href="mailto:info@smartnetsa.co.za" className="sn-btn-secondary">
+                Contact the Information Officer <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+
+            <article className="sn-about-feature">
+              <span>PAIA MANUAL</span>
+              <h2>Access to our records.</h2>
+              <p>
+                Our public manual explains the records we hold and how to
+                request access under PAIA.
+              </p>
+              <a
+                href="/paia-manual.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="sn-btn-secondary"
+              >
+                Read the PAIA manual <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+          </div>
+
+          <p className="sn-content-intro">
+            For procurement checks, contact us for current company documents
+            and a SARS Tax Compliance Status PIN that you can verify with SARS.
+          </p>
 
           <div className="sn-content-section-head sn-about-method">
             <span>HOW WE DELIVER</span>
